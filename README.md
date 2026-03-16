@@ -1,2 +1,2 @@
-# Fu-ball-Analytics
+# Fußball-Analytics
 Fußball Agent 
